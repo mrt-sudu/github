@@ -1,0 +1,15 @@
+# WorkBuddy 项目内部数据（含记忆/配置，不入库）
+.workbuddy/
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# 日志/临时
+*.log
+tmp/
